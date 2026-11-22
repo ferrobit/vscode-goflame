@@ -1,0 +1,12 @@
+#!/bin/sh
+
+. "./.CameraConfiguration"
+
+JSON=$(
+	cat <<DELIMITER
+{
+	"AudioSourceToken":"asrc"
+}
+DELIMITER
+)
+json_test audiosource/GetAudioSourceOptions
