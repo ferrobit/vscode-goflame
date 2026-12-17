@@ -8,4 +8,4 @@ JSON=$(
 }
 DELIMITER
 )
-json_test event/GetEventProperties
+json_test events/GetEventProperties

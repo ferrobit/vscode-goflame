@@ -1,0 +1,13 @@
+#!/bin/sh
+
+. "./.CameraConfiguration"
+
+PROTO="SOAP"
+
+JSON=$(
+	cat <<DELIMITER
+{
+}
+DELIMITER
+)
+json_test events/GetEventProperties
